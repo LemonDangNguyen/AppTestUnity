@@ -1,0 +1,225 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.test.unityandroid"
+4    android:installLocation="preferExternal"
+5    android:versionCode="1"
+6    android:versionName="1.0" >
+7
+8    <uses-sdk
+9        android:minSdkVersion="23"
+10        android:targetSdkVersion="36" />
+11
+12    <supports-screens
+12-->C:\Users\Admin\Desktop\note\android_unity\launcher\src\main\AndroidManifest.xml:9:5-14:40
+13        android:anyDensity="true"
+13-->C:\Users\Admin\Desktop\note\android_unity\launcher\src\main\AndroidManifest.xml:10:9-34
+14        android:largeScreens="true"
+14-->C:\Users\Admin\Desktop\note\android_unity\launcher\src\main\AndroidManifest.xml:11:9-36
+15        android:normalScreens="true"
+15-->C:\Users\Admin\Desktop\note\android_unity\launcher\src\main\AndroidManifest.xml:12:9-37
+16        android:smallScreens="true"
+16-->C:\Users\Admin\Desktop\note\android_unity\launcher\src\main\AndroidManifest.xml:13:9-36
+17        android:xlargeScreens="true" />
+17-->C:\Users\Admin\Desktop\note\android_unity\launcher\src\main\AndroidManifest.xml:14:9-37
+18
+19    <uses-permission android:name="android.permission.INTERNET" />
+19-->[:unityLibrary] C:\Users\Admin\Desktop\note\android_unity\unityLibrary\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:8:5-67
+19-->[:unityLibrary] C:\Users\Admin\Desktop\note\android_unity\unityLibrary\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:8:22-64
+20
+21    <uses-feature android:glEsVersion="0x00030000" />
+21-->[:unityLibrary] C:\Users\Admin\Desktop\note\android_unity\unityLibrary\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:10:5-54
+21-->[:unityLibrary] C:\Users\Admin\Desktop\note\android_unity\unityLibrary\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:10:19-51
+22    <uses-feature
+22-->[:unityLibrary] C:\Users\Admin\Desktop\note\android_unity\unityLibrary\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:11:5-13:36
+23        android:name="android.hardware.vulkan.version"
+23-->[:unityLibrary] C:\Users\Admin\Desktop\note\android_unity\unityLibrary\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:12:9-55
+24        android:required="false" />
+24-->[:unityLibrary] C:\Users\Admin\Desktop\note\android_unity\unityLibrary\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:13:9-33
+25    <uses-feature
+25-->[:unityLibrary] C:\Users\Admin\Desktop\note\android_unity\unityLibrary\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:14:5-16:36
+26        android:name="android.hardware.touchscreen"
+26-->[:unityLibrary] C:\Users\Admin\Desktop\note\android_unity\unityLibrary\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:15:9-52
+27        android:required="false" />
+27-->[:unityLibrary] C:\Users\Admin\Desktop\note\android_unity\unityLibrary\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:16:9-33
+28    <uses-feature
+28-->[:unityLibrary] C:\Users\Admin\Desktop\note\android_unity\unityLibrary\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:17:5-19:36
+29        android:name="android.hardware.touchscreen.multitouch"
+29-->[:unityLibrary] C:\Users\Admin\Desktop\note\android_unity\unityLibrary\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:18:9-63
+30        android:required="false" />
+30-->[:unityLibrary] C:\Users\Admin\Desktop\note\android_unity\unityLibrary\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:19:9-33
+31    <uses-feature
+31-->[:unityLibrary] C:\Users\Admin\Desktop\note\android_unity\unityLibrary\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:20:5-22:36
+32        android:name="android.hardware.touchscreen.multitouch.distinct"
+32-->[:unityLibrary] C:\Users\Admin\Desktop\note\android_unity\unityLibrary\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:21:9-72
+33        android:required="false" />
+33-->[:unityLibrary] C:\Users\Admin\Desktop\note\android_unity\unityLibrary\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:22:9-33
+34
+35    <permission
+35-->[androidx.core:core:1.9.0] C:\Users\Admin\.gradle\caches\8.13\transforms\a5e1f2bf04f8eecb0bf3d26f170d7d18\transformed\core-1.9.0\AndroidManifest.xml:22:5-24:47
+36        android:name="com.test.unityandroid.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+36-->[androidx.core:core:1.9.0] C:\Users\Admin\.gradle\caches\8.13\transforms\a5e1f2bf04f8eecb0bf3d26f170d7d18\transformed\core-1.9.0\AndroidManifest.xml:23:9-81
+37        android:protectionLevel="signature" />
+37-->[androidx.core:core:1.9.0] C:\Users\Admin\.gradle\caches\8.13\transforms\a5e1f2bf04f8eecb0bf3d26f170d7d18\transformed\core-1.9.0\AndroidManifest.xml:24:9-44
+38
+39    <uses-permission android:name="com.test.unityandroid.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+39-->[androidx.core:core:1.9.0] C:\Users\Admin\.gradle\caches\8.13\transforms\a5e1f2bf04f8eecb0bf3d26f170d7d18\transformed\core-1.9.0\AndroidManifest.xml:26:5-97
+39-->[androidx.core:core:1.9.0] C:\Users\Admin\.gradle\caches\8.13\transforms\a5e1f2bf04f8eecb0bf3d26f170d7d18\transformed\core-1.9.0\AndroidManifest.xml:26:22-94
+40
+41    <application
+41-->C:\Users\Admin\Desktop\note\android_unity\launcher\src\main\AndroidManifest.xml:6:5-8:44
+42        android:appCategory="game"
+42-->[:unityLibrary] C:\Users\Admin\Desktop\note\android_unity\unityLibrary\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:25:9-35
+43        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+43-->[androidx.core:core:1.9.0] C:\Users\Admin\.gradle\caches\8.13\transforms\a5e1f2bf04f8eecb0bf3d26f170d7d18\transformed\core-1.9.0\AndroidManifest.xml:28:18-86
+44        android:debuggable="true"
+45        android:enableOnBackInvokedCallback="false"
+45-->[:unityLibrary] C:\Users\Admin\Desktop\note\android_unity\unityLibrary\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:26:9-52
+46        android:extractNativeLibs="true"
+47        android:icon="@mipmap/app_icon"
+47-->C:\Users\Admin\Desktop\note\android_unity\launcher\src\main\AndroidManifest.xml:7:9-40
+48        android:label="@string/app_name"
+48-->C:\Users\Admin\Desktop\note\android_unity\launcher\src\main\AndroidManifest.xml:8:9-41
+49        android:testOnly="true" >
+50        <meta-data
+50-->[:unityLibrary] C:\Users\Admin\Desktop\note\android_unity\unityLibrary\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:28:9-30:33
+51            android:name="unity.splash-mode"
+51-->[:unityLibrary] C:\Users\Admin\Desktop\note\android_unity\unityLibrary\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:29:13-45
+52            android:value="0" />
+52-->[:unityLibrary] C:\Users\Admin\Desktop\note\android_unity\unityLibrary\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:30:13-30
+53        <meta-data
+53-->[:unityLibrary] C:\Users\Admin\Desktop\note\android_unity\unityLibrary\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:31:9-33:36
+54            android:name="unity.splash-enable"
+54-->[:unityLibrary] C:\Users\Admin\Desktop\note\android_unity\unityLibrary\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:32:13-47
+55            android:value="True" />
+55-->[:unityLibrary] C:\Users\Admin\Desktop\note\android_unity\unityLibrary\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:33:13-33
+56        <meta-data
+56-->[:unityLibrary] C:\Users\Admin\Desktop\note\android_unity\unityLibrary\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:34:9-36:36
+57            android:name="unity.launch-fullscreen"
+57-->[:unityLibrary] C:\Users\Admin\Desktop\note\android_unity\unityLibrary\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:35:13-51
+58            android:value="True" />
+58-->[:unityLibrary] C:\Users\Admin\Desktop\note\android_unity\unityLibrary\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:36:13-33
+59        <meta-data
+59-->[:unityLibrary] C:\Users\Admin\Desktop\note\android_unity\unityLibrary\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:37:9-39:36
+60            android:name="unity.render-outside-safearea"
+60-->[:unityLibrary] C:\Users\Admin\Desktop\note\android_unity\unityLibrary\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:38:13-57
+61            android:value="True" />
+61-->[:unityLibrary] C:\Users\Admin\Desktop\note\android_unity\unityLibrary\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:39:13-33
+62        <meta-data
+62-->[:unityLibrary] C:\Users\Admin\Desktop\note\android_unity\unityLibrary\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:40:9-42:50
+63            android:name="notch.config"
+63-->[:unityLibrary] C:\Users\Admin\Desktop\note\android_unity\unityLibrary\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:41:13-40
+64            android:value="portrait|landscape" />
+64-->[:unityLibrary] C:\Users\Admin\Desktop\note\android_unity\unityLibrary\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:42:13-47
+65        <meta-data
+65-->[:unityLibrary] C:\Users\Admin\Desktop\note\android_unity\unityLibrary\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:43:9-45:36
+66            android:name="unity.auto-report-fully-drawn"
+66-->[:unityLibrary] C:\Users\Admin\Desktop\note\android_unity\unityLibrary\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:44:13-57
+67            android:value="true" />
+67-->[:unityLibrary] C:\Users\Admin\Desktop\note\android_unity\unityLibrary\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:45:13-33
+68        <meta-data
+68-->[:unityLibrary] C:\Users\Admin\Desktop\note\android_unity\unityLibrary\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:46:9-48:36
+69            android:name="unity.strip-engine-code"
+69-->[:unityLibrary] C:\Users\Admin\Desktop\note\android_unity\unityLibrary\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:47:13-51
+70            android:value="true" />
+70-->[:unityLibrary] C:\Users\Admin\Desktop\note\android_unity\unityLibrary\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:48:13-33
+71        <meta-data
+71-->[:unityLibrary] C:\Users\Admin\Desktop\note\android_unity\unityLibrary\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:49:9-51:36
+72            android:name="unity.auto-set-game-state"
+72-->[:unityLibrary] C:\Users\Admin\Desktop\note\android_unity\unityLibrary\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:50:13-53
+73            android:value="true" />
+73-->[:unityLibrary] C:\Users\Admin\Desktop\note\android_unity\unityLibrary\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:51:13-33
+74
+75        <activity
+75-->[:unityLibrary] C:\Users\Admin\Desktop\note\android_unity\unityLibrary\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:53:9-88:20
+76            android:name="com.unity3d.player.UnityPlayerGameActivity"
+76-->[:unityLibrary] C:\Users\Admin\Desktop\note\android_unity\unityLibrary\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:54:13-70
+77            android:configChanges="mcc|mnc|locale|touchscreen|keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|fontScale|layoutDirection|density"
+77-->[:unityLibrary] C:\Users\Admin\Desktop\note\android_unity\unityLibrary\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:55:13-194
+78            android:enabled="true"
+78-->[:unityLibrary] C:\Users\Admin\Desktop\note\android_unity\unityLibrary\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:56:13-35
+79            android:exported="true"
+79-->[:unityLibrary] C:\Users\Admin\Desktop\note\android_unity\unityLibrary\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:57:13-36
+80            android:hardwareAccelerated="false"
+80-->[:unityLibrary] C:\Users\Admin\Desktop\note\android_unity\unityLibrary\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:58:13-48
+81            android:launchMode="singleTask"
+81-->[:unityLibrary] C:\Users\Admin\Desktop\note\android_unity\unityLibrary\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:59:13-44
+82            android:resizeableActivity="true"
+82-->[:unityLibrary] C:\Users\Admin\Desktop\note\android_unity\unityLibrary\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:60:13-46
+83            android:screenOrientation="fullUser"
+83-->[:unityLibrary] C:\Users\Admin\Desktop\note\android_unity\unityLibrary\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:61:13-49
+84            android:theme="@style/BaseUnityGameActivityTheme" >
+84-->[:unityLibrary] C:\Users\Admin\Desktop\note\android_unity\unityLibrary\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:62:13-62
+85            <intent-filter>
+85-->[:unityLibrary] C:\Users\Admin\Desktop\note\android_unity\unityLibrary\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:63:13-67:29
+86                <category android:name="android.intent.category.LAUNCHER" />
+86-->[:unityLibrary] C:\Users\Admin\Desktop\note\android_unity\unityLibrary\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:64:17-77
+86-->[:unityLibrary] C:\Users\Admin\Desktop\note\android_unity\unityLibrary\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:64:27-74
+87
+88                <action android:name="android.intent.action.MAIN" />
+88-->[:unityLibrary] C:\Users\Admin\Desktop\note\android_unity\unityLibrary\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:66:17-69
+88-->[:unityLibrary] C:\Users\Admin\Desktop\note\android_unity\unityLibrary\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:66:25-66
+89            </intent-filter>
+90
+91            <meta-data
+91-->[:unityLibrary] C:\Users\Admin\Desktop\note\android_unity\unityLibrary\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:69:13-71:40
+92                android:name="unityplayer.UnityActivity"
+92-->[:unityLibrary] C:\Users\Admin\Desktop\note\android_unity\unityLibrary\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:70:17-57
+93                android:value="true" />
+93-->[:unityLibrary] C:\Users\Admin\Desktop\note\android_unity\unityLibrary\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:71:17-37
+94            <meta-data
+94-->[:unityLibrary] C:\Users\Admin\Desktop\note\android_unity\unityLibrary\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:72:13-74:40
+95                android:name="android.app.lib_name"
+95-->[:unityLibrary] C:\Users\Admin\Desktop\note\android_unity\unityLibrary\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:73:17-52
+96                android:value="game" />
+96-->[:unityLibrary] C:\Users\Admin\Desktop\note\android_unity\unityLibrary\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:74:17-37
+97            <meta-data
+97-->[:unityLibrary] C:\Users\Admin\Desktop\note\android_unity\unityLibrary\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:75:13-77:71
+98                android:name="WindowManagerPreference:FreeformWindowSize"
+98-->[:unityLibrary] C:\Users\Admin\Desktop\note\android_unity\unityLibrary\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:76:17-74
+99                android:value="@string/FreeformWindowSize_maximize" />
+99-->[:unityLibrary] C:\Users\Admin\Desktop\note\android_unity\unityLibrary\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:77:17-68
+100            <meta-data
+100-->[:unityLibrary] C:\Users\Admin\Desktop\note\android_unity\unityLibrary\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:78:13-80:79
+101                android:name="WindowManagerPreference:FreeformWindowOrientation"
+101-->[:unityLibrary] C:\Users\Admin\Desktop\note\android_unity\unityLibrary\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:79:17-81
+102                android:value="@string/FreeformWindowOrientation_landscape" />
+102-->[:unityLibrary] C:\Users\Admin\Desktop\note\android_unity\unityLibrary\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:80:17-76
+103            <meta-data
+103-->[:unityLibrary] C:\Users\Admin\Desktop\note\android_unity\unityLibrary\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:81:13-83:40
+104                android:name="notch_support"
+104-->[:unityLibrary] C:\Users\Admin\Desktop\note\android_unity\unityLibrary\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:82:17-45
+105                android:value="true" />
+105-->[:unityLibrary] C:\Users\Admin\Desktop\note\android_unity\unityLibrary\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:83:17-37
+106
+107            <layout
+107-->[:unityLibrary] C:\Users\Admin\Desktop\note\android_unity\unityLibrary\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:85:13-87:44
+108                android:minHeight="300px"
+108-->[:unityLibrary] C:\Users\Admin\Desktop\note\android_unity\unityLibrary\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:86:17-42
+109                android:minWidth="400px" />
+109-->[:unityLibrary] C:\Users\Admin\Desktop\note\android_unity\unityLibrary\build\intermediates\merged_manifest\debug\processDebugManifest\AndroidManifest.xml:87:17-41
+110        </activity>
+111
+112        <provider
+112-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Admin\.gradle\caches\8.13\transforms\c736a196e3028afd11eca7a69b09d38d\transformed\emoji2-1.2.0\AndroidManifest.xml:24:9-32:20
+113            android:name="androidx.startup.InitializationProvider"
+113-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Admin\.gradle\caches\8.13\transforms\c736a196e3028afd11eca7a69b09d38d\transformed\emoji2-1.2.0\AndroidManifest.xml:25:13-67
+114            android:authorities="com.test.unityandroid.androidx-startup"
+114-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Admin\.gradle\caches\8.13\transforms\c736a196e3028afd11eca7a69b09d38d\transformed\emoji2-1.2.0\AndroidManifest.xml:26:13-68
+115            android:exported="false" >
+115-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Admin\.gradle\caches\8.13\transforms\c736a196e3028afd11eca7a69b09d38d\transformed\emoji2-1.2.0\AndroidManifest.xml:27:13-37
+116            <meta-data
+116-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Admin\.gradle\caches\8.13\transforms\c736a196e3028afd11eca7a69b09d38d\transformed\emoji2-1.2.0\AndroidManifest.xml:29:13-31:52
+117                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+117-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Admin\.gradle\caches\8.13\transforms\c736a196e3028afd11eca7a69b09d38d\transformed\emoji2-1.2.0\AndroidManifest.xml:30:17-75
+118                android:value="androidx.startup" />
+118-->[androidx.emoji2:emoji2:1.2.0] C:\Users\Admin\.gradle\caches\8.13\transforms\c736a196e3028afd11eca7a69b09d38d\transformed\emoji2-1.2.0\AndroidManifest.xml:31:17-49
+119            <meta-data
+119-->[androidx.lifecycle:lifecycle-process:2.4.1] C:\Users\Admin\.gradle\caches\8.13\transforms\91a45965f1852b280e588b9ea0d87725\transformed\lifecycle-process-2.4.1\AndroidManifest.xml:31:13-33:52
+120                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+120-->[androidx.lifecycle:lifecycle-process:2.4.1] C:\Users\Admin\.gradle\caches\8.13\transforms\91a45965f1852b280e588b9ea0d87725\transformed\lifecycle-process-2.4.1\AndroidManifest.xml:32:17-78
+121                android:value="androidx.startup" />
+121-->[androidx.lifecycle:lifecycle-process:2.4.1] C:\Users\Admin\.gradle\caches\8.13\transforms\91a45965f1852b280e588b9ea0d87725\transformed\lifecycle-process-2.4.1\AndroidManifest.xml:33:17-49
+122        </provider>
+123    </application>
+124
+125</manifest>

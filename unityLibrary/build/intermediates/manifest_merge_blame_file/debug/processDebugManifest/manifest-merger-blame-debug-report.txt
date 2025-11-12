@@ -1,0 +1,157 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    xmlns:tools="http://schemas.android.com/tools"
+4    package="com.unity3d.player" >
+5
+6    <uses-sdk android:minSdkVersion="23" />
+7
+8    <uses-permission android:name="android.permission.INTERNET" />
+8-->C:\Users\Admin\Desktop\note\android_unity\unityLibrary\src\main\AndroidManifest.xml:5:5-67
+8-->C:\Users\Admin\Desktop\note\android_unity\unityLibrary\src\main\AndroidManifest.xml:5:22-64
+9
+10    <uses-feature android:glEsVersion="0x00030000" />
+10-->C:\Users\Admin\Desktop\note\android_unity\unityLibrary\src\main\AndroidManifest.xml:7:5-54
+10-->C:\Users\Admin\Desktop\note\android_unity\unityLibrary\src\main\AndroidManifest.xml:7:19-51
+11    <uses-feature
+11-->C:\Users\Admin\Desktop\note\android_unity\unityLibrary\src\main\AndroidManifest.xml:8:5-10:36
+12        android:name="android.hardware.vulkan.version"
+12-->C:\Users\Admin\Desktop\note\android_unity\unityLibrary\src\main\AndroidManifest.xml:9:9-55
+13        android:required="false" />
+13-->C:\Users\Admin\Desktop\note\android_unity\unityLibrary\src\main\AndroidManifest.xml:10:9-33
+14    <uses-feature
+14-->C:\Users\Admin\Desktop\note\android_unity\unityLibrary\src\main\AndroidManifest.xml:11:5-13:36
+15        android:name="android.hardware.touchscreen"
+15-->C:\Users\Admin\Desktop\note\android_unity\unityLibrary\src\main\AndroidManifest.xml:12:9-52
+16        android:required="false" />
+16-->C:\Users\Admin\Desktop\note\android_unity\unityLibrary\src\main\AndroidManifest.xml:13:9-33
+17    <uses-feature
+17-->C:\Users\Admin\Desktop\note\android_unity\unityLibrary\src\main\AndroidManifest.xml:14:5-16:36
+18        android:name="android.hardware.touchscreen.multitouch"
+18-->C:\Users\Admin\Desktop\note\android_unity\unityLibrary\src\main\AndroidManifest.xml:15:9-63
+19        android:required="false" />
+19-->C:\Users\Admin\Desktop\note\android_unity\unityLibrary\src\main\AndroidManifest.xml:16:9-33
+20    <uses-feature
+20-->C:\Users\Admin\Desktop\note\android_unity\unityLibrary\src\main\AndroidManifest.xml:17:5-19:36
+21        android:name="android.hardware.touchscreen.multitouch.distinct"
+21-->C:\Users\Admin\Desktop\note\android_unity\unityLibrary\src\main\AndroidManifest.xml:18:9-72
+22        android:required="false" />
+22-->C:\Users\Admin\Desktop\note\android_unity\unityLibrary\src\main\AndroidManifest.xml:19:9-33
+23
+24    <application
+24-->C:\Users\Admin\Desktop\note\android_unity\unityLibrary\src\main\AndroidManifest.xml:21:5-81:19
+25        android:appCategory="game"
+25-->C:\Users\Admin\Desktop\note\android_unity\unityLibrary\src\main\AndroidManifest.xml:22:9-35
+26        android:enableOnBackInvokedCallback="false"
+26-->C:\Users\Admin\Desktop\note\android_unity\unityLibrary\src\main\AndroidManifest.xml:23:9-52
+27        android:extractNativeLibs="true" >
+27-->C:\Users\Admin\Desktop\note\android_unity\unityLibrary\src\main\AndroidManifest.xml:24:9-41
+28        <meta-data
+28-->C:\Users\Admin\Desktop\note\android_unity\unityLibrary\src\main\AndroidManifest.xml:25:9-27:33
+29            android:name="unity.splash-mode"
+29-->C:\Users\Admin\Desktop\note\android_unity\unityLibrary\src\main\AndroidManifest.xml:26:13-45
+30            android:value="0" />
+30-->C:\Users\Admin\Desktop\note\android_unity\unityLibrary\src\main\AndroidManifest.xml:27:13-30
+31        <meta-data
+31-->C:\Users\Admin\Desktop\note\android_unity\unityLibrary\src\main\AndroidManifest.xml:28:9-30:36
+32            android:name="unity.splash-enable"
+32-->C:\Users\Admin\Desktop\note\android_unity\unityLibrary\src\main\AndroidManifest.xml:29:13-47
+33            android:value="True" />
+33-->C:\Users\Admin\Desktop\note\android_unity\unityLibrary\src\main\AndroidManifest.xml:30:13-33
+34        <meta-data
+34-->C:\Users\Admin\Desktop\note\android_unity\unityLibrary\src\main\AndroidManifest.xml:31:9-33:36
+35            android:name="unity.launch-fullscreen"
+35-->C:\Users\Admin\Desktop\note\android_unity\unityLibrary\src\main\AndroidManifest.xml:32:13-51
+36            android:value="True" />
+36-->C:\Users\Admin\Desktop\note\android_unity\unityLibrary\src\main\AndroidManifest.xml:33:13-33
+37        <meta-data
+37-->C:\Users\Admin\Desktop\note\android_unity\unityLibrary\src\main\AndroidManifest.xml:34:9-36:36
+38            android:name="unity.render-outside-safearea"
+38-->C:\Users\Admin\Desktop\note\android_unity\unityLibrary\src\main\AndroidManifest.xml:35:13-57
+39            android:value="True" />
+39-->C:\Users\Admin\Desktop\note\android_unity\unityLibrary\src\main\AndroidManifest.xml:36:13-33
+40        <meta-data
+40-->C:\Users\Admin\Desktop\note\android_unity\unityLibrary\src\main\AndroidManifest.xml:37:9-39:50
+41            android:name="notch.config"
+41-->C:\Users\Admin\Desktop\note\android_unity\unityLibrary\src\main\AndroidManifest.xml:38:13-40
+42            android:value="portrait|landscape" />
+42-->C:\Users\Admin\Desktop\note\android_unity\unityLibrary\src\main\AndroidManifest.xml:39:13-47
+43        <meta-data
+43-->C:\Users\Admin\Desktop\note\android_unity\unityLibrary\src\main\AndroidManifest.xml:40:9-42:36
+44            android:name="unity.auto-report-fully-drawn"
+44-->C:\Users\Admin\Desktop\note\android_unity\unityLibrary\src\main\AndroidManifest.xml:41:13-57
+45            android:value="true" />
+45-->C:\Users\Admin\Desktop\note\android_unity\unityLibrary\src\main\AndroidManifest.xml:42:13-33
+46        <meta-data
+46-->C:\Users\Admin\Desktop\note\android_unity\unityLibrary\src\main\AndroidManifest.xml:43:9-45:36
+47            android:name="unity.strip-engine-code"
+47-->C:\Users\Admin\Desktop\note\android_unity\unityLibrary\src\main\AndroidManifest.xml:44:13-51
+48            android:value="true" />
+48-->C:\Users\Admin\Desktop\note\android_unity\unityLibrary\src\main\AndroidManifest.xml:45:13-33
+49        <meta-data
+49-->C:\Users\Admin\Desktop\note\android_unity\unityLibrary\src\main\AndroidManifest.xml:46:9-48:36
+50            android:name="unity.auto-set-game-state"
+50-->C:\Users\Admin\Desktop\note\android_unity\unityLibrary\src\main\AndroidManifest.xml:47:13-53
+51            android:value="true" />
+51-->C:\Users\Admin\Desktop\note\android_unity\unityLibrary\src\main\AndroidManifest.xml:48:13-33
+52
+53        <activity
+53-->C:\Users\Admin\Desktop\note\android_unity\unityLibrary\src\main\AndroidManifest.xml:50:9-80:20
+54            android:name="com.unity3d.player.UnityPlayerGameActivity"
+54-->C:\Users\Admin\Desktop\note\android_unity\unityLibrary\src\main\AndroidManifest.xml:51:13-70
+55            android:configChanges="mcc|mnc|locale|touchscreen|keyboard|keyboardHidden|navigation|orientation|screenLayout|uiMode|screenSize|smallestScreenSize|fontScale|layoutDirection|density"
+55-->C:\Users\Admin\Desktop\note\android_unity\unityLibrary\src\main\AndroidManifest.xml:52:13-194
+56            android:enabled="true"
+56-->C:\Users\Admin\Desktop\note\android_unity\unityLibrary\src\main\AndroidManifest.xml:53:13-35
+57            android:exported="true"
+57-->C:\Users\Admin\Desktop\note\android_unity\unityLibrary\src\main\AndroidManifest.xml:54:13-36
+58            android:hardwareAccelerated="false"
+58-->C:\Users\Admin\Desktop\note\android_unity\unityLibrary\src\main\AndroidManifest.xml:55:13-48
+59            android:launchMode="singleTask"
+59-->C:\Users\Admin\Desktop\note\android_unity\unityLibrary\src\main\AndroidManifest.xml:56:13-44
+60            android:resizeableActivity="true"
+60-->C:\Users\Admin\Desktop\note\android_unity\unityLibrary\src\main\AndroidManifest.xml:57:13-46
+61            android:screenOrientation="fullUser"
+61-->C:\Users\Admin\Desktop\note\android_unity\unityLibrary\src\main\AndroidManifest.xml:58:13-49
+62            android:theme="@style/BaseUnityGameActivityTheme" >
+62-->C:\Users\Admin\Desktop\note\android_unity\unityLibrary\src\main\AndroidManifest.xml:59:13-62
+63            <meta-data
+63-->C:\Users\Admin\Desktop\note\android_unity\unityLibrary\src\main\AndroidManifest.xml:61:13-63:40
+64                android:name="unityplayer.UnityActivity"
+64-->C:\Users\Admin\Desktop\note\android_unity\unityLibrary\src\main\AndroidManifest.xml:62:17-57
+65                android:value="true" />
+65-->C:\Users\Admin\Desktop\note\android_unity\unityLibrary\src\main\AndroidManifest.xml:63:17-37
+66            <meta-data
+66-->C:\Users\Admin\Desktop\note\android_unity\unityLibrary\src\main\AndroidManifest.xml:64:13-66:40
+67                android:name="android.app.lib_name"
+67-->C:\Users\Admin\Desktop\note\android_unity\unityLibrary\src\main\AndroidManifest.xml:65:17-52
+68                android:value="game" />
+68-->C:\Users\Admin\Desktop\note\android_unity\unityLibrary\src\main\AndroidManifest.xml:66:17-37
+69            <meta-data
+69-->C:\Users\Admin\Desktop\note\android_unity\unityLibrary\src\main\AndroidManifest.xml:67:13-69:71
+70                android:name="WindowManagerPreference:FreeformWindowSize"
+70-->C:\Users\Admin\Desktop\note\android_unity\unityLibrary\src\main\AndroidManifest.xml:68:17-74
+71                android:value="@string/FreeformWindowSize_maximize" />
+71-->C:\Users\Admin\Desktop\note\android_unity\unityLibrary\src\main\AndroidManifest.xml:69:17-68
+72            <meta-data
+72-->C:\Users\Admin\Desktop\note\android_unity\unityLibrary\src\main\AndroidManifest.xml:70:13-72:79
+73                android:name="WindowManagerPreference:FreeformWindowOrientation"
+73-->C:\Users\Admin\Desktop\note\android_unity\unityLibrary\src\main\AndroidManifest.xml:71:17-81
+74                android:value="@string/FreeformWindowOrientation_landscape" />
+74-->C:\Users\Admin\Desktop\note\android_unity\unityLibrary\src\main\AndroidManifest.xml:72:17-76
+75            <meta-data
+75-->C:\Users\Admin\Desktop\note\android_unity\unityLibrary\src\main\AndroidManifest.xml:73:13-75:40
+76                android:name="notch_support"
+76-->C:\Users\Admin\Desktop\note\android_unity\unityLibrary\src\main\AndroidManifest.xml:74:17-45
+77                android:value="true" />
+77-->C:\Users\Admin\Desktop\note\android_unity\unityLibrary\src\main\AndroidManifest.xml:75:17-37
+78
+79            <layout
+79-->C:\Users\Admin\Desktop\note\android_unity\unityLibrary\src\main\AndroidManifest.xml:77:13-79:45
+80                android:minHeight="300px"
+80-->C:\Users\Admin\Desktop\note\android_unity\unityLibrary\src\main\AndroidManifest.xml:79:17-42
+81                android:minWidth="400px" />
+81-->C:\Users\Admin\Desktop\note\android_unity\unityLibrary\src\main\AndroidManifest.xml:78:17-41
+82        </activity>
+83    </application>
+84
+85</manifest>
